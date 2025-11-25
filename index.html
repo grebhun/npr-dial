@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Potentiometer Reader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Potentiometers</h1>
+    
+    <div class="potentiometer">
+      <h2>Potentiometer 1</h2>
+      <div id="value1" class="value">--</div>
+    </div>
+    
+    <div class="potentiometer">
+      <h2>Potentiometer 2</h2>
+      <div id="value2" class="value">--</div>
+    </div>
+    
+    <div class="potentiometer">
+      <h2>Potentiometer 3</h2>
+      <div id="value3" class="value">--</div>
+    </div>
+    
+    <button id="connectBtn">Connect</button>
+    <button id="disconnectBtn" disabled>Disconnect</button>
+    <div class="status" id="status">Not connected</div>
+  </div>
+
+  <script src="arduino.js"></script>
+</body>
+</html>
